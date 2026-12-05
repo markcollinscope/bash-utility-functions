@@ -116,6 +116,7 @@ main()
 	else
 		if (( $# != 1 )); then Usage; fi
 		setvar PARTFN "$1"
+		vbecho "PARTFN: $PARTFN";
 		searchForMatch "$PARTFN" "$FILEPATTERN"
 	fi
 }
